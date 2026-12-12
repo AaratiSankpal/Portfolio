@@ -1,0 +1,231 @@
+/* .App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+} */
+
+.quizapp, .result-page {
+  max-width: 600px;
+  margin: 8PX auto;
+}
+.option-button.correct { background-color: #d4edda; }
+.option-button.incorrect { background-color: #f8d7da;}
+
+
+.home {
+  max-width: 800px;
+  margin: 64px auto; 
+  padding: 40px;      
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  text-align: left;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.home h1 {
+  text-align: center;
+  font-size: 40px;    
+  color: #007bff;
+  margin-bottom: 32px; 
+}
+
+
+.home h3 {
+  text-align: center;
+  font-size: 24px;    
+  color: #333;
+  margin-bottom: 32px; 
+}
+
+
+.home h5 {
+  font-size: 17px;
+  font-weight: 400;
+  margin-bottom: 16px;
+  line-height: normal;
+  padding-left: 30px;
+  position: relative;
+  color: #444;
+}
+
+
+.home h5::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #28a745;
+  font-weight: bold;
+}
+
+
+.home .btn-primary {
+  display: block;
+  margin: 40px auto 0;      
+  padding: 12px 32px;       
+  font-size: 20px;          
+  font-weight: 500;
+  background-color: #28a745;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.home .btn-primary:hover {
+  background-color: #218838;
+}
+.attempt-count{
+  font-size: 20PX;
+  font-weight: 900;
+  color: #218838; ;
+}
+
+
+
+
+/* Result */
+
+
+ .result-page {
+
+   font-family: 'Segoe UI', sans-serif; 
+}
+
+.result-box {
+  text-align: center;
+} 
+.score {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 24px; 
+}
+.review-list {
+  text-align: left;
+  margin-top: 32px; 
+  padding-left: 12px; 
+  list-style-type: none;
+}
+.review-list li {
+  padding: 16px; 
+  margin-bottom: 16px;
+  border-left: 5px solid transparent;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.review-list li.correct {
+  background-color: #d4edda;
+  width: 700px;
+}
+
+.review-list li.incorrect {
+  width: 700px;
+ 
+  background-color: #f8d7da;
+}
+
+.result-box .btn-primary {
+  padding: 12px 32px; 
+  font-size: 17.6px; 
+  background-color: #007bff;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 500;
+  margin:40px auto 0;
+  position: relative;
+  left: 95px;
+  transition: background-color 0.3s ease;
+}
+
+.result-box .btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* Exit button */
+
+
+.btn{
+  display: flex;
+  justify-content: center;
+  gap: 1px; 
+}
+
+.btn {
+  padding: 12px 32px;
+  font-size: 17.6px;
+  border-radius: 8px;
+  font-weight: 500;
+ margin:40px auto 0;
+   position: relative;
+  left: 95px;
+  
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-danger:hover {
+  background-color: #b02a37;
+}
+.btn1{
+
+   padding: 12px 32px;
+  font-size: 17.6px;
+  border-radius: 8px;
+  font-weight: 500;
+  margin:50px 50px -2;
+  margin-left: 98px;
+ 
+
+}
+
+/* ExitPage */
+
+
+.exit-page{
+  text-align: center;
+  font-size: 40px;
+  position: absolute;
+ top: 20%;
+ left: 5%;
+ color: #28a745;
+}

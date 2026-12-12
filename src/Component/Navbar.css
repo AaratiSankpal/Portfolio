@@ -1,0 +1,18 @@
+.abc{
+    width: 100%;
+    height: 75px;
+    background-color: aqua;
+}
+.id1{
+    text-decoration: none;
+    font-size: 40px;
+    padding: 0px 20px;
+    margin-left: 140px;
+    top: 10px;
+}
+.id1:hover{
+    background-color: blueviolet;
+    color: palevioletred;
+    font-style: italic;
+    border-radius:5px;
+}
